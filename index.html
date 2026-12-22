@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vrouum · La route, pas le chrono</title>
+<meta name="description" content="Vrouum, l'app moto par des motards, pour des motards : des balades qui tortillent, les potes à côté, et le plaisir de rouler au centre de tout.">
+<meta name="theme-color" content="#06080b">
+<meta property="og:title" content="Vrouum · La route, pas le chrono">
+<meta property="og:description" content="Par des motards, pour des motards. Balades sur mesure, potes, communauté.">
+<meta property="og:image" content="assets/img/balades.webp">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Vrouum, accueil">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 8 L12.5 24 L16 15 L19.5 24 L26 8" fill="none" stroke="#43d8e8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      VROUUM
+    </a>
+    <ul>
+      <li><a href="#balades">Balades</a></li>
+      <li><a href="#potes">Potes</a></li>
+      <li><a href="#communaute">Communauté</a></li>
+      <li><a href="#arcade">Arcade</a></li>
+    </ul>
+    <a class="btn small" href="#bientot">Bientôt sur les stores</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ ACCROCHE ============ -->
+<section class="hero">
+  <svg class="road" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="ghost" d="M-40 965 C 320 950 540 925 660 800 S 760 460 920 500 S 1110 690 1250 460 S 1400 190 1500 150"/>
+    <path class="ghost" d="M-40 885 C 320 870 540 845 660 720 S 760 380 920 420 S 1110 610 1250 380 S 1400 110 1500 70"/>
+    <path class="glow"  d="M-40 925 C 320 910 540 885 660 760 S 760 420 920 460 S 1110 650 1250 420 S 1400 150 1500 110"/>
+    <path class="trail" d="M-40 925 C 320 910 540 885 660 760 S 760 420 920 460 S 1110 650 1250 420 S 1400 150 1500 110"/>
+  </svg>
+  <div class="horizon" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div>
+      <span class="eyebrow mono reveal">App moto · Android et iPhone</span>
+      <h1 class="reveal" style="--d:.1s">La route,<br><span class="thin">pas le</span> chrono.</h1>
+      <p class="lead reveal" style="--d:.2s"><strong>Par des motards, pour des motards.</strong> Des balades qui tortillent, les potes à côté, et le plaisir de rouler au centre de tout.</p>
+      <div class="ctas reveal" style="--d:.3s">
+        <a class="btn primary" href="#balades">Découvrir l'app <span class="arrow">→</span></a>
+        <a class="btn" href="#bientot">Rejoindre les premiers tests</a>
+      </div>
+    </div>
+    <div class="hero-phones reveal" style="--d:.25s">
+      <div class="phone p2"><div class="screen"><img src="assets/img/guidage.webp" alt="Tableau de bord avec le prochain virage annoncé" width="412" height="915"></div></div>
+      <div class="phone p1"><div class="screen"><img src="assets/img/balades.webp" alt="Trois boucles de 2 h 25 proposées autour du départ" width="412" height="915"></div></div>
+    </div>
+  </div>
+  <div class="scroll-hint mono" aria-hidden="true"><i></i></div>
+</section>
+
+<!-- ============ MANIFESTE ============ -->
+<section class="manifesto">
+  <div class="wrap">
+    <span class="eyebrow mono">Ce qui compte</span>
+    <p data-split style="margin-top:34px">Ici, personne ne mesure qui va le plus vite. On compte les <em>virages</em>, les <em>cols</em>, les levers de soleil et les <em>potes</em> croisés en route.</p>
+    <p class="sign mono reveal">Vitesse et angle : pas la priorité. La balade : toujours.</p>
+  </div>
+  <div class="wrap" style="margin-top:clamp(80px,10vw,130px)">
+    <div class="pillars reveal">
+      <div><b>Balades sur mesure</b><span>Une durée, une envie, trois boucles.</span></div>
+      <div><b>Entre potes</b><span>Un choc de téléphones, et c'est parti.</span></div>
+      <div><b>Communauté</b><span>Les belles routes, partagées par ceux qui les roulent.</span></div>
+      <div><b>Privé d'abord</b><span>La trace reste sur le téléphone.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 01 BALADES ============ -->
+<section class="chapter" id="balades">
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">01 · BALADES</span>
+        <h2>Une durée.<br>Une envie.<br><span class="thin">La boucle est prête.</span></h2>
+      </div>
+      <div class="reveal" style="--d:.15s">
+        <p class="intro"><strong>2 h 30 ou 120 km, et c'est tout ce qu'il faut dire.</strong> Vrouum trace trois boucles qui tortillent autour du départ, avec des virages fluides, enchaînés, en épingle, ou un peu de tout. Une zone entourée sur la carte guide le tracé sans l'enfermer. Et une balade, ça se dicte aussi à voix haute.</p>
+        <ul class="chips">
+          <li>Durée ou kilomètres</li><li>Style de virages</li><li>Zone à entourer</li><li>Météo au départ</li><li>Péages, voies rapides, chemins de terre</li><li>Relais Waze ou Google Maps</li>
+        </ul>
+      </div>
+    </div>
+    <div class="trio">
+      <figure class="reveal"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/trace.webp" alt="La balade choisie, avec météo, heure de départ et bouton Gaaaz" width="412" height="924"></div></div>
+        <figcaption><b>Trois propositions</b>La plus variée, la plus fluide, la plus sauvage : il n'y a qu'à choisir.</figcaption></figure>
+      <figure class="reveal" style="--d:.12s"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/virages.webp" alt="Choix du style de virages : fluides, enchaînés, épingles, mixte" width="412" height="924"></div></div>
+        <figcaption><b>Des virages au goût du jour</b>Grandes courbes, lacets serrés ou un peu de tout.</figcaption></figure>
+      <figure class="reveal" style="--d:.24s"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/options.webp" alt="Options de la balade : boucle, aller-retour, zone sur la carte" width="412" height="915"></div></div>
+        <figcaption><b>Boucle, aller-retour ou destination</b>Avec un passage par le col qui fait envie.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 SUR LA ROUTE ============ -->
+<section class="chapter">
+  <div class="wrap split">
+    <div class="phones reveal">
+      <div class="phone"><div class="screen"><img loading="lazy" src="assets/img/guidage.webp" alt="Tableau de bord sombre avec le prochain virage annoncé" width="412" height="915"></div></div>
+      <div class="phone"><div class="screen"><img loading="lazy" src="assets/img/compteur.webp" alt="Relais vers Waze, Google Maps ou le tableau de bord" width="412" height="924"></div></div>
+    </div>
+    <div class="reveal" style="--d:.15s">
+      <span class="num">02 · SUR LA ROUTE</span>
+      <h2>Au guidon.<br><span class="thin">Ou dans la poche.</span></h2>
+      <p class="intro" style="margin-top:28px">Un tableau de bord lisible d'un coup d'œil, le prochain virage annoncé, la pause café d'un geste. Ou bien Waze devant, et Vrouum enregistre la virée en silence, écran éteint.</p>
+      <dl class="facts">
+        <div><dt>Guidage</dt><dd><b>Le prochain virage, sa distance, son sens.</b> Rien de plus.</dd></div>
+        <div><dt>Pause café</dt><dd>La virée attend, le tracé reprend au redémarrage.</dd></div>
+        <div><dt>Apparence</dt><dd>Néon, clair ou sombre, jour ou nuit selon le soleil.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 SOUVENIRS ============ -->
+<section class="chapter" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">03 · SOUVENIRS</span>
+        <h2>Chaque sortie<br><span class="thin">mérite sa fête.</span></h2>
+      </div>
+      <p class="intro reveal" style="--d:.15s">À l'arrivée : le tracé, les kilomètres, les virages avalés, le dénivelé grimpé. <strong>De l'XP, des niveaux, et des hauts faits aux noms qui sentent le bitume.</strong> Au fil des mois, un compteur qui raconte toutes les routes roulées.</p>
+    </div>
+    <div class="trio">
+      <figure class="reveal"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/bouclee.webp" alt="Sortie bouclée : 61,7 km, 46 virages, niveau 3" width="412" height="915"></div></div>
+        <figcaption><b>Sortie bouclée</b>Le bilan tombe, la jauge d'XP grimpe.</figcaption></figure>
+      <figure class="reveal" style="--d:.12s"><div class="phone tall"><div class="screen"><img loading="lazy" src="assets/img/souvenirs.webp" alt="Compteur : 309 kilomètres avalés, inclinomètre, virages et dénivelé" width="412" height="1500"></div></div>
+        <figcaption><b>Le compteur des souvenirs</b>Kilomètres avalés, virages, mètres grimpés, prochaine étape.</figcaption></figure>
+      <figure class="reveal" style="--d:.24s"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/hauts-faits.webp" alt="Collection de hauts faits débloqués" width="412" height="915"></div></div>
+        <figcaption><b>La collection</b>Explorateur, Grimpeur, Toutes saisons… à débloquer en roulant.</figcaption></figure>
+    </div>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Virolor</span><span>Avale-bitume</span><span>Lève-tôt</span><span>Grimpeur</span><span>Fesses d'acier</span><span>Givré</span><span>Grande échappée</span><span>Explorateur</span><span>Toutes saisons</span><span>La classique</span><span>Contact</span>
+      <span>Virolor</span><span>Avale-bitume</span><span>Lève-tôt</span><span>Grimpeur</span><span>Fesses d'acier</span><span>Givré</span><span>Grande échappée</span><span>Explorateur</span><span>Toutes saisons</span><span>La classique</span><span>Contact</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 POTES ============ -->
+<section class="chapter potes" id="potes">
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">04 · POTES</span>
+        <h2>Un pote&nbsp;?<br><span class="thin">Cognez les téléphones.</span></h2>
+      </div>
+      <p class="intro reveal" style="--d:.15s"><strong>Pas de recherche, pas d'inconnus.</strong> Deux téléphones qui se cognent, et c'est un pote. Avant de partir, un choc par pote présent : le groupe roule ensemble. La balade du jour passe d'un téléphone à l'autre, ou part par WhatsApp et par mail.</p>
+    </div>
+    <div class="bump" data-loop>
+      <span class="ring"></span><span class="ring r2"></span>
+      <div class="phone left"><div class="screen"><img loading="lazy" src="assets/img/cogner.webp" alt="Écran Cogne : approcher le téléphone de celui d'un pote" width="412" height="915"></div></div>
+      <div class="phone right"><div class="screen"><img loading="lazy" src="assets/img/groupe.webp" alt="Départ en groupe avec deux potes" width="412" height="915"></div></div>
+    </div>
+    <div class="potes-grid reveal">
+      <div><span class="mono">Rouler ensemble</span><b>+20 % d'XP en groupe</b><p>Un choc par pote présent au départ, et toute la bande gagne plus.</p></div>
+      <div><span class="mono">Donner la balade</span><b>Un choc, c'est transmis</b><p>Le pote à côté reçoit le tracé, prêt à rouler.</p></div>
+      <div><span class="mono">Partager</span><b>WhatsApp ou mail</b><p>Pour ceux qui ne sont pas là, ou pour publier à toute la communauté.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 COMMUNAUTÉ ============ -->
+<section class="chapter" id="communaute">
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">05 · COMMUNAUTÉ</span>
+        <h2>Les belles routes,<br><span class="thin">par ceux qui les roulent.</span></h2>
+      </div>
+      <p class="intro reveal" style="--d:.15s">Des balades publiées par les pilotes du coin, mises en favori par ceux qui les ont roulées. Un podium où l'on compare les kilomètres, les virages, les sorties et les hauts faits. <strong>Jamais la vitesse.</strong></p>
+    </div>
+    <div class="row">
+      <div class="reveal"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/communaute-balades.webp" style="object-position:bottom" alt="Balades de la communauté autour du départ" width="412" height="915"></div></div></div>
+      <div class="reveal" style="--d:.12s"><div class="phone tall"><div class="screen"><img loading="lazy" src="assets/img/podium.webp" alt="Podium des pilotes classés à l'XP" width="412" height="1500"></div></div></div>
+      <div class="reveal" style="--d:.24s"><div class="phone"><div class="screen"><img loading="lazy" src="assets/img/communaute.webp" alt="Communauté : pilotes, kilomètres du mois, hauts faits les plus rares" width="412" height="915"></div></div></div>
+    </div>
+    <p class="quote reveal">« Où en est la bande, <em>sans jamais compter la vitesse</em>. »</p>
+  </div>
+</section>
+
+<!-- ============ 06 GARAGE ============ -->
+<section class="chapter" style="padding-top:0">
+  <div class="wrap garage">
+    <div class="phone reveal"><div class="screen"><img loading="lazy" src="assets/img/garage.webp" alt="Garage : moto néon personnalisable" width="412" height="915"></div></div>
+    <div class="reveal" style="--d:.15s">
+      <span class="num">06 · GARAGE</span>
+      <h2>La moto,<br><span class="thin">en néon.</span></h2>
+      <p class="intro" style="margin-top:28px">Peinture, lumières, pseudo : la moto du garage porte les kilomètres roulés ensemble. Un petit plaisir à ouvrir entre deux sorties.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 ARCADE ============ -->
+<section class="chapter arcade" id="arcade" data-loop>
+  <div class="speedlines" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">07 · ARCADE</span>
+        <h2>La vitesse&nbsp;?<br><span class="thin">Elle a son circuit.</span></h2>
+      </div>
+      <p class="intro reveal" style="--d:.15s">Sur la route, on profite. <strong>Dans l'Arcade, on attaque :</strong> courses néon, défi du jour, turbo, et les fantômes des potes à battre. Le seul endroit de Vrouum où le chrono a son mot à dire.</p>
+    </div>
+    <div class="arcade-stage">
+      <div class="landscape reveal"><div class="screen"><img loading="lazy" src="assets/img/arcade-paysage.webp" alt="Course Arcade en néon, écran en paysage" width="915" height="412"></div></div>
+      <div class="stack">
+        <div class="phone reveal" style="--d:.12s"><div class="screen"><img loading="lazy" src="assets/img/arcade-victoire.webp" alt="Victoire : première place, médaille d'or" width="412" height="915"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 LE TÉLÉPHONE D'ABORD ============ -->
+<section class="chapter">
+  <div class="wrap">
+    <div class="head">
+      <div class="reveal">
+        <span class="num">08 · CONFIANCE</span>
+        <h2>Le téléphone<br><span class="thin">d'abord.</span></h2>
+      </div>
+      <p class="intro reveal" style="--d:.15s">Les virées appartiennent à ceux qui les roulent. <strong>Pas de compte obligatoire, pas de publicité, rien de revendu.</strong></p>
+    </div>
+    <div class="trust reveal">
+      <div><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10 18.5h4"/></svg><b>La trace reste sur le téléphone</b><p>Position précise, vitesse, angles : rien de tout cela ne quitte l'appareil.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><path d="M3 3l18 18"/></svg><b>Ça enregistre sans réseau</b><p>Au fond d'une vallée, la virée continue de s'écrire.</p></div>
+      <div><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="9.5" r="2.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M15 14.5c2.8-.4 5.3 1.2 6 4.5"/></svg><b>Communauté en option</b><p>Une connexion Google ou Apple, seulement pour qui veut partager.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></svg><b>Compte supprimé d'un geste</b><p>Depuis l'app, et toutes les données de la communauté s'effacent. <a href="supprimer-mon-compte/" style="color:var(--cyan)">Comment faire</a></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPEL FINAL ============ -->
+<section class="final" id="bientot">
+  <div class="glowdisc" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow mono reveal">Bientôt</span>
+    <h2 class="reveal" style="margin-top:26px">On roule<br><span class="thin">ensemble&nbsp;?</span></h2>
+    <p class="reveal">Vrouum arrive sur Google Play et l'App Store. Les premiers tests se font entre potes motards : il reste de la place sur la grille de départ.</p>
+    <div class="ctas reveal">
+      <a class="btn primary" href="#" data-contact>Rejoindre les tests <span class="arrow">→</span></a>
+    </div>
+    <div class="ctas reveal" style="margin-top:22px">
+      <span class="store"><small>Bientôt sur</small><span>Google Play</span></span>
+      <span class="store"><small>Bientôt sur</small><span>App Store</span></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Vrouum · fait main, pour rouler.</span>
+    <nav>
+      <a href="confidentialite/">Confidentialité</a>
+      <a href="supprimer-mon-compte/">Supprimer son compte</a>
+      <a href="#" data-contact>Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>
