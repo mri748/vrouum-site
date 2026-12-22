@@ -201,7 +201,7 @@ figcaption b{display:block;color:var(--text);font-weight:600;font-size:16px;marg
 .arcade-stage .phone{box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 30px 90px -40px rgba(169,139,255,.7)}
 
 /* ---------- Le téléphone d'abord ---------- */
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
 .trust div{background:var(--bg-2);padding:clamp(28px,4vw,48px)}
 .trust svg{width:28px;height:28px;stroke:var(--cyan);fill:none;stroke-width:1.6;margin-bottom:22px;filter:drop-shadow(0 0 6px rgba(67,216,232,.5))}
 .trust b{display:block;font-size:24px;letter-spacing:-.025em;margin-bottom:8px}
