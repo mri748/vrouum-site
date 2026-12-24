@@ -13,4 +13,4 @@ Site statique (HTML, CSS, un peu de JS), sans framework ni service externe : pol
 ## Mise en ligne (GitHub Pages, gratuit)
 1. Créer un dépôt public, par exemple `vrouum-site`, et y pousser le contenu de ce dossier.
 2. Settings > Pages > Deploy from a branch > `main` / racine.
-3. Le site est servi sur `https://<compte>.github.io/vrouum-site/`.
+3. Le site est servi sur `https://vrouum.fr` (domaine chez OVH, fichier `CNAME`).
