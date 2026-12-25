@@ -37,7 +37,7 @@
 <li>les amis, ajoutés en cognant les téléphones ;</li>
 <li>les balades partagées par choix : leur tracé prévu, et un point de départ arrondi à une dizaine de kilomètres ;</li>
 <li>les temps et fantômes du mode Arcade ;</li>
-<li>les retours envoyés, avec une capture d'écran seulement si la case est cochée.</li>
+<li>les retours envoyés : le texte écrit ou dicté, le système (Android ou iPhone), la taille de l'écran et la version de l'app ; pour un retour à la voix, le nom des écrans ouverts pendant l'écoute, sans leur contenu ; une capture d'écran seulement si la case est cochée.</li>
 </ul>
 <p>Le profil est public par défaut et peut passer en privé. Ces données sont hébergées par Supabase, dans l'Union européenne. Elles ne sont ni vendues, ni utilisées pour de la publicité.</p>
 
@@ -45,7 +45,9 @@
 <p>Si elle est activée, une copie des virées part sur le serveur, chiffrée sur le téléphone avec une clé que nous n'avons jamais (gardée par Google ou iCloud sur le compte). Nous ne pouvons pas la lire. Elle est effacée avec le compte.</p>
 
 <h2>Services utilisés sans compte</h2>
-<p>Pour calculer une balade, afficher la carte ou la météo, l'app envoie des positions ou des adresses à des services gratuits, dont le point de départ de la recherche, qui peut être la position actuelle précise (une adresse tapée suffit aussi) : OpenStreetMap (cartes, Nominatim, Overpass), Valhalla (itinéraires), Photon (recherche d'adresses) et Open-Meteo (météo). La dictée vocale utilise la reconnaissance vocale du téléphone (Google ou Apple). En roulant, Valhalla reçoit les derniers points GPS, pour la limite de vitesse, et Open-Meteo une position arrondie. Overpass reçoit la position en sortie libre, tous les 2 km environ, et la zone des sorties pour l'Atlas.</p>
+<p>Pour calculer une balade, afficher la carte ou la météo, l'app envoie des positions ou des adresses à des services gratuits, dont le point de départ de la recherche, qui peut être la position actuelle précise (une adresse tapée suffit aussi) : OpenStreetMap (cartes, Nominatim, Overpass), Valhalla (itinéraires), Photon (recherche d'adresses) et Open-Meteo (météo). Les points d'une balade recherchée passent par le serveur de routes de Vrouum pour calculer le trajet. En roulant, Valhalla reçoit les derniers points GPS, pour la limite de vitesse, et Open-Meteo une position arrondie. Overpass reçoit la position en sortie libre, tous les 2 km environ, et la zone des sorties pour l'Atlas.</p>
+<p>La dictée utilise la reconnaissance vocale du téléphone. Selon le téléphone, la voix peut être envoyée à Google ou à Apple pour être transcrite. Elle n'arrive jamais sur notre serveur. Le micro ne s'ouvre qu'en touchant son bouton et se coupe quand l'app n'est plus à l'écran.</p>
+<p>Avec l'accord du pilote, Vrouum envoie un court signalement quand l'app se ferme toute seule ou rencontre une erreur : version de l'app, système du téléphone, type d'erreur, lignes du code concernées et jour. Ni position, ni trajet, ni compte, ni texte écrit. Il est effacé après 90 jours. Sans lien avec un compte, il ne peut pas être retrouvé ni effacé à la demande. Comme pour toute connexion, notre hébergeur voit l'adresse IP ; elle n'est pas gardée avec le signalement. L'envoi s'arrête à tout moment dans Réglages, Coulisses.</p>
 
 <h2>Droits</h2>
 <p>Le compte se supprime à tout moment dans l'app (Paddock &gt; Réglages &gt; Compte &gt; Supprimer le compte) : toutes les données communautaires sont effacées. Le détail est sur la page <a class="link" href="../supprimer-mon-compte/">Supprimer son compte</a>.</p>
