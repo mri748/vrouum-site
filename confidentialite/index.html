@@ -22,20 +22,29 @@
 <main class="doc"><div class="wrap">
 <span class="eyebrow mono">Confidentialité</span>
 <h1>Vrouum&nbsp;: confidentialité</h1>
-<p class="date">Dernière mise à jour : 31 décembre 2026</p>
+<p class="date">Dernière mise à jour : 1er janvier 2027</p>
 <p class="lede">Vrouum est éditée par unetdev, particulier, en France. Contact : <a class="link" href="#" data-contact data-contact-text>[adresse de contact]</a>.</p>
 
-<h2>Ce qui reste sur le téléphone</h2>
-<p>Les traces des virées, la vitesse, les angles et les freinages sont enregistrés sur le téléphone. Vrouum ne les reçoit jamais en clair. Ils ne sont jamais publiés. Une virée envoyée à un ami contient son tracé et ses mesures, sans les abords du départ, de la maison et du travail.</p>
+<h2>Trajets, vitesse et angles</h2>
+<p>Les traces des virées, la vitesse, les angles et les freinages sont enregistrés sur le téléphone. Ils ne sont jamais publiés dans la communauté. Ils en sortent dans ces cas seulement :</p>
+<ul>
+<li>la sauvegarde en ligne de Vrouum, si elle est activée : chiffrée, nous ne pouvons pas la lire ;</li>
+<li>la sauvegarde Google ou iCloud du téléphone, selon ses réglages, et le dossier de sauvegarde, s'il est choisi : sans le chiffrement de Vrouum ;</li>
+<li>un export lancé à la main ;</li>
+<li>dans les anciennes versions de l'app, une capture d'écran jointe à un retour, si elle en montre ;</li>
+<li>une virée à refaire : son trajet, sans vitesse ni angle, part au GPS choisi ;</li>
+<li>une image partagée : la forme du trajet, sans ses bouts ni carte, jamais la vitesse ni l'angle.</li>
+</ul>
+<p>La position et l'itinéraire d'une balade partent aussi vers des services de carte, de routes et de météo, et vers le GPS choisi : voir « Services utilisés sans compte ».</p>
 
 <h2>En rejoignant la communauté (facultatif)</h2>
 <p>La connexion se fait avec Google ou Apple. Nous conservons alors :</p>
 <ul>
 <li>un identifiant de compte et l'adresse e-mail fournie par Google ou Apple ;</li>
 <li>le pseudo, la couleur, l'XP et les hauts faits ;</li>
-<li>des totaux (km et nombre de sorties du mois et de la semaine) ;</li>
+<li>pour un profil public, des totaux (km, virages, dénivelé, heures et nombre de sorties, pour la semaine, le mois et depuis le début), et la date et l'heure de départ de la sortie qui a fait gagner chaque haut fait ou niveau ; en passant en privé, ils sont effacés du serveur à l'envoi suivant ;</li>
 <li>les amis, ajoutés côte à côte quand les deux pilotes se sont choisis, ou avec un code ;</li>
-<li>les balades partagées par choix : leur tracé prévu, et un point de départ arrondi à une dizaine de kilomètres ;</li>
+<li>les balades publiées ou envoyées à des amis, par choix : leur nom, leur longueur, leur durée prévue, leurs virages, leur tracé prévu et ses étapes, et un point de départ arrondi à une dizaine de kilomètres. Ni vitesse, ni angle, ni date de sortie. Avant l'envoi, l'app propose de masquer le départ et l'arrivée : le téléphone retire alors au moins 500 mètres de tracé autour de chaque point masqué. La case est cochée d'avance près du domicile, du travail ou d'un lieu déjà masqué, et quand aucun domicile n'est enregistré. Un départ ou une arrivée non masqués sont visibles au mètre près. Le tracé qui passe près du domicile ou du travail enregistrés est coupé aussi, sauf si le départ ou l'arrivée y est montré exprès. Les anciennes versions de l'app ne proposent pas ce choix : elles masquent toujours le départ, mais l'arrivée seulement près du domicile, du travail ou d'un lieu déjà masqué. Un nom écrit à la main part tel quel, sauf s'il contient le nom donné au domicile ou au travail ;</li>
 <li>les balades publiées pour tous, visibles dans toute la France ; sur la carte de France, leur départ et leur arrivée sont coupés plus largement, autour de points décalés tirés une fois pour chaque pilote (jamais le lieu exact) ;</li>
 <li>les avis donnés sur les balades (notes, état de la route, un mot, le jour), visibles par les pilotes qui voient la balade ;</li>
 <li>les idées proposées, relues par nous avant d'être visibles par tous les pilotes connectés, et les votes, dont seul le nombre est montré ;</li>
@@ -43,12 +52,12 @@
 <li>les signalements envoyés, lus par nous seuls et effacés une fois traités, la liste des pilotes bloqués, qui ne sont pas prévenus, la date d'acceptation des règles de publication et, pour un compte suspendu, la raison et la durée ;</li>
 <li>les temps et fantômes du mode Arcade ; avec un profil public, les meilleurs fantômes d'une course roulent chez les autres pilotes connectés, avec le pseudo et la couleur ;</li>
 <li>les temps du classement des cols (Bitume) : la moto choisie pour la course, le temps et le jour, montrés aux pilotes connectés avec le pseudo et la couleur, pour un profil public seulement. Gardés sans être montrés, pour vérifier un temps : les temps intermédiaires, le trajet dans le jeu (jamais une position réelle), les images par seconde, la commande des gaz et l'heure des envois ;</li>
-<li>pour la notification « Podium perdu » (Android), tant qu'elle est activée, ce qui est le réglage d'origine pour un profil public avec un temps au classement : une clé tirée au hasard sur le téléphone, dont le serveur ne garde que l'empreinte. Avec elle, le téléphone redemande environ toutes les deux heures, même app fermée, les places du pilote. Couper la notification ou supprimer le compte efface la clé du serveur ;</li>
-<li>les motos du garage (marque, modèle, année, peinture), seulement après un choix dans l'app : visibles de tous les pilotes, des amis, ou de personne. Sur « Personne », elles ne sont pas envoyées ;</li>
+<li>pour les notifications (Android), activées au départ : une clé tirée au hasard sur le téléphone, dont le serveur ne garde que l'empreinte, le compte et la date. Avec elle, même app fermée, le téléphone interroge notre serveur environ une fois par heure, de 8 h à 22 h, et aussi quand l'app est utilisée. Elle ne donne accès qu'à ceci : pour « Podium perdu », les places du pilote dans Bitume et le pseudo de qui passe devant ; pour « Amis », le pseudo des pilotes qui demandent et des amis de la semaine, et le nom, la longueur et le départ arrondi (une dizaine de km) des balades envoyées par des amis. Couper les deux notifications ou se déconnecter efface la clé du téléphone et, avec du réseau, son empreinte du serveur ; sans réseau, il n'y reste qu'une empreinte devenue inutilisable. Supprimer le compte l'efface aussi ;</li>
+<li>la marque, le modèle et l'année des motos du garage, dès la connexion, même avec un profil privé ou le réglage « Personne ». Un modèle absent de la liste commune y est ajouté, sans montrer par qui. Les montrer reste un choix : à tous les pilotes, aux amis, ou à personne. La peinture n'est envoyée que si les motos se montrent ;</li>
 <li>entre amis seulement : le petit nom et le compteur des motos, et les motos vendues avec leurs années ;</li>
 <li>les demandes d'ami : une demande acceptée est effacée ; refusée, annulée ou sans réponse, elle n'est plus montrée au bout de 30 jours au plus tard, et s'efface à la demande suivante de l'un des deux pilotes ;</li>
 <li>les signalements d'un profil, lus par nous seuls ;</li>
-<li>les retours envoyés : le texte écrit ou dicté, le système (Android ou iPhone), la taille de l'écran et la version de l'app ; pour un retour à la voix, le nom des écrans ouverts pendant l'écoute, sans leur contenu ; une capture d'écran seulement si la case est cochée.</li>
+<li>les retours envoyés depuis une ancienne version de l'app (les versions récentes n'en envoient plus) : le texte écrit ou dicté, le système (Android ou iPhone), la taille de l'écran et la version de l'app ; pour un retour à la voix, le nom des écrans ouverts pendant l'écoute, sans leur contenu ; une capture d'écran seulement si la case est cochée. Les autres pilotes ne les voient pas. Ils restent sur le serveur, captures comprises, jusqu'à leur effacement par nous ou jusqu'à la suppression du compte, puis disparaissent des copies de secours en 60 jours environ.</li>
 </ul>
 <p>Le profil est public par défaut et peut passer en privé. Un profil public montre aux autres pilotes connectés le niveau, les hauts faits, les totaux de route, les records dans les jeux, les balades publiées et le mois d'arrivée. Il ne montre jamais un trajet roulé, un lieu, une vitesse, un angle ni la photo d'une moto. Un profil privé ne montre que le pseudo, même aux amis. Un pilote bloqué ne voit plus le profil, et n'est pas prévenu. Avec un profil privé, les idées et les avis s'affichent sans le pseudo, sauf pour les amis, et les temps des cols ne sont pas montrés.</p>
 <p>Tant que l'écran d'ajout d'un ami est ouvert, le téléphone envoie sa position arrondie à une dizaine de kilomètres. Le pseudo et la couleur, même d'un profil privé, sont alors visibles des pilotes des environs qui ont cet écran ouvert au même moment, sauf en cas de blocage. Rien d'autre du profil ne se montre avant que les deux se soient choisis. À la fermeture de l'écran, cette présence s'efface du serveur.</p>
@@ -85,8 +94,14 @@
 <p>La dictée utilise la reconnaissance vocale du téléphone. Selon le téléphone, la voix peut être envoyée à Google ou à Apple pour être transcrite. Elle n'arrive jamais sur notre serveur. Le micro ne s'ouvre qu'en touchant son bouton et se coupe quand l'app n'est plus à l'écran.</p>
 <p>Avec l'accord du pilote, Vrouum envoie un court signalement quand l'app se ferme toute seule ou rencontre une erreur : version de l'app, système du téléphone, type d'erreur, lignes du code concernées et jour. Pour une panne du jeu « Bitume », il ajoute la route et la moto choisies, le nombre de courses et leur durée, la fluidité, la mémoire, la chaleur et la température de la batterie, le type d'erreur d'affichage, et la façon dont l'app s'est arrêtée. Ni position, ni trajet, ni compte, ni texte écrit. Il est effacé après 90 jours. Sans lien avec un compte, il ne peut pas être retrouvé ni effacé à la demande. Comme pour toute connexion, notre hébergeur voit l'adresse IP ; elle n'est pas gardée avec le signalement. L'envoi s'arrête à tout moment dans Réglages, Coulisses.</p>
 
+<h2>Statistiques anonymes</h2>
+<p>Pour savoir ce qui sert dans l'app, Vrouum compte par jour les pages ouvertes, l'usage de quelques fonctions (sortie lancée, guidage, recherche de balade, entretien noté, vue 3D, partage) et les parties commencées, finies ou abandonnées dans chaque jeu. Le téléphone additionne, puis envoie ces totaux au plus quelques fois par jour.</p>
+<p>Ils ne contiennent ni compte, ni pseudo, ni numéro de téléphone ou d'installation, ni lieu, ni trajet, ni nom de route ou de moto, ni texte écrit, ni heure. Le serveur ajoute les totaux de tous les téléphones et ne garde que le jour, ce qui est compté et le nombre, 25 mois au plus ; puis ils disparaissent des copies de secours en 60 jours environ. Sans lien avec une personne, ils ne peuvent pas être retrouvés ni effacés à la demande.</p>
+<p>Comme pour toute connexion, notre hébergeur voit l'adresse IP ; elle n'est pas mise dans les statistiques.</p>
+<p>L'envoi est actif au départ. Il se coupe à tout moment dans Réglages, Coulisses, « Statistiques anonymes » : les totaux pas encore partis sont alors effacés du téléphone.</p>
+
 <h2>Droits</h2>
-<p>Le compte se supprime à tout moment dans l'app (Paddock &gt; Réglages &gt; Compte &gt; Supprimer le compte) : toutes les données communautaires sont effacées de Vrouum. Le détail est sur la page <a class="link" href="../supprimer-mon-compte/">Supprimer son compte</a>.</p>
+<p>Le compte se supprime à tout moment dans l'app (Pilotes &gt; Réglages, l'engrenage en haut à droite &gt; Compte &gt; Supprimer le compte) : toutes les données communautaires liées au compte sont effacées de Vrouum. Le détail est sur la page <a class="link" href="../supprimer-mon-compte/">Supprimer son compte</a>.</p>
 <p>Pour accéder aux données, les corriger ou poser une question, écrire à <a class="link" href="#" data-contact data-contact-text>[adresse de contact]</a>. Il est aussi possible de saisir la <a class="link" href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a>.</p>
 
 <h2>Enfants</h2>
