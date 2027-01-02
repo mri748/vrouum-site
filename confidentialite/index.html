@@ -22,7 +22,7 @@
 <main class="doc"><div class="wrap">
 <span class="eyebrow mono">Confidentialité</span>
 <h1>Vrouum&nbsp;: confidentialité</h1>
-<p class="date">Dernière mise à jour : 1er janvier 2027</p>
+<p class="date">Dernière mise à jour : 2 janvier 2027</p>
 <p class="lede">Vrouum est éditée par unetdev, particulier, en France. Contact : <a class="link" href="#" data-contact data-contact-text>[adresse de contact]</a>.</p>
 
 <h2>Trajets, vitesse et angles</h2>
@@ -84,7 +84,7 @@
 <li>Valhalla (itinéraires) et Overpass (données de la carte) passent d'abord par le serveur de Vrouum, puis par des serveurs publics s'il ne peut pas répondre. Valhalla reçoit le départ, les étapes et le tracé des balades, et la position pour le trajet jusqu'à une balade ouverte ; dans une zone masquée, ce trajet n'est demandé qu'en touchant « Rejoindre ». Overpass reçoit la zone d'une balade ou du départ pour les stations, la Maison ou le départ habituel, arrondi à environ 3 km, pour les routes du coin de l'Atlas, et la zone d'une sortie hors de France pour ses cols.</li>
 <li>L'IGN (noms de lieux et adresses) reçoit ce qui est tapé dans la recherche, avec une position arrondie au kilomètre pour proposer d'abord les lieux proches, et les points d'une balade à nommer, arrondis à une centaine de mètres. Photon et Nominatim les reçoivent aussi quand le lieu peut être à l'étranger, ou si l'IGN ne répond pas.</li>
 <li>Pour l'affiche de l'année, Nominatim reçoit le milieu des coins les plus roulés, jamais une zone masquée.</li>
-<li>Open-Meteo (météo) reçoit des points de la balade, de la carte affichée ou d'une virée à refaire, arrondis à cent mètres au plus fin.</li>
+<li>Open-Meteo (météo) reçoit des points de la balade, de la carte affichée ou d'une virée à refaire, arrondis à cent mètres au plus fin. À l'ouverture de l'accueil, il reçoit aussi, sans rien toucher, la position ou le départ choisi, et le milieu de six balades gardées au plus, arrondis à une dizaine de kilomètres. Sans l'autorisation de position, la position ne part pas, mais le milieu des balades gardées part quand même. Open-Meteo indique effacer ses journaux, qui peuvent contenir ces points, au bout de 90 jours.</li>
 <li>OpenStreetMap reçoit la zone de carte affichée ; data.economie.gouv.fr (prix des carburants), la place d'une station touchée.</li>
 <li>Au toucher seulement, une autre app s'ouvre : Street View reçoit le point choisi ; l'app de cartes du téléphone, l'arrivée d'une étape.</li>
 </ul>
